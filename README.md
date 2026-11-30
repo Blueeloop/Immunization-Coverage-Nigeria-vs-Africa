@@ -1,17 +1,43 @@
 # Immunization Coverage: Nigeria vs Africa
 
-This project compares Nigeria's routine immunization coverage with African peers and examines where progress has stalled. It combines WHO/UNICEF WUENIC estimates with the 2023–24 Nigeria Demographic and Health Survey to separate national trends from within-country inequality.
+A portfolio analysis of Nigeria's routine immunization coverage against African peers, with a subnational and equity view from the 2023–24 Nigeria Demographic and Health Survey.
 
-## Research question
+[Open the dashboard](dashboard/index.html)
 
-How does Nigeria's DTP3 and measles coverage compare with African peers, and where is progress stagnating?
+## Headline findings
 
-## Planned outputs
+- Nigeria's 2025 WUENIC DTP3 estimate is **62.0%**, compared with an African country median of **84.5%**.
+- Measles first-dose coverage is **56.0%**, compared with a median of **82.0%**.
+- Both estimates are below their 2019 levels: DTP3 is down **4.0** percentage points and MCV1 is down **2.0** points.
+- DHS 2023–24 shows wide internal variation: DTP3 ranges from **10.9% in Sokoto** to **94.6% in Cross River**.
+- The DTP3 wealth gap is **49.6** percentage points between the lowest and highest wealth quintiles.
 
-- WUENIC trend lines for Nigeria against the African country median.
-- A peer comparison of latest coverage and change since the 2019 baseline.
-- State-level DHS maps for DTP3 and basic vaccination coverage.
-- Equity breakdowns by wealth quintile and urban/rural residence.
-- A dashboard and short memo focused on comparability and survey-administrative differences.
+## What is in this project
 
-Data definitions and caveats are recorded in the [data notes](notes/data_notes.md).
+- `src/fetch_data.py` downloads WUENIC trends, the DHS key-indicators PDF and Nigeria state boundaries.
+- `src/build_coverage.py` parses DHS Table 15 and builds trend, peer, state and equity datasets.
+- `src/generate_figures.py` produces the trend, stagnation, map and equity figures.
+- `src/build_dashboard.py` builds the standalone dashboard and its GitHub Pages copy.
+- `src/build_memo.py` generates the written analysis.
+- `notes/data_notes.md` documents definitions, denominators and limitations.
+
+## Reproduction
+
+```bash
+pip install -r requirements.txt
+py -3 src/fetch_data.py
+py -3 src/build_coverage.py
+py -3 src/generate_figures.py
+py -3 src/build_dashboard.py
+py -3 src/build_memo.py
+```
+
+The dashboard can be opened locally from `dashboard/index.html`. GitHub Pages serves the `docs/` copy.
+
+## Sources
+
+- WHO/UNICEF Estimates of National Immunization Coverage, processed by Our World in Data.
+- Nigeria Demographic and Health Survey 2023–24, Key Indicators Report, Table 15.
+- geoBoundaries Nigeria ADM1.
+
+WUENIC national estimates and DHS household survey results are kept in separate views because they use different methods, denominators and reference periods. See [data notes](notes/data_notes.md) for details.
