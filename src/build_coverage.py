@@ -117,7 +117,7 @@ def extract_numbers(line: str) -> list[float]:
     ]
 
 
-def parse_dhs_rows() -> tuple[pd.DataFrame, pd.DataFrame]:
+def parse_dhs_rows() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     lines = []
     with pdfplumber.open(RAW / "nga_dhs_2023_24_pr157.pdf") as document:
         for page in document.pages:
@@ -125,7 +125,7 @@ def parse_dhs_rows() -> tuple[pd.DataFrame, pd.DataFrame]:
             if "Table 15" in text:
                 lines.extend(line.strip() for line in text.splitlines() if line.strip())
 
-    labels = STATES + EQUITY_GROUPS
+    labels = STATES + EQUITY_GROUPS + ["Total"]
     parsed = {}
     for line in lines:
         for label in labels:
@@ -158,14 +158,15 @@ def parse_dhs_rows() -> tuple[pd.DataFrame, pd.DataFrame]:
         row = make_row(label)
         row["group_type"] = "residence" if label in {"Urban", "Rural"} else "wealth"
         equity_rows.append(row)
+    national = pd.DataFrame([make_row("Total")])
 
-    return pd.DataFrame(state_rows), pd.DataFrame(equity_rows)
+    return pd.DataFrame(state_rows), pd.DataFrame(equity_rows), national
 
 
 def main() -> None:
     PROCESSED.mkdir(parents=True, exist_ok=True)
     benchmarks, peer, summary = build_trends()
-    states, equity = parse_dhs_rows()
+    states, equity, national = parse_dhs_rows()
 
     for antigen in ["DTP3", "MCV1"]:
         trend = benchmarks[benchmarks["antigen"] == antigen][
@@ -177,6 +178,7 @@ def main() -> None:
     summary.to_csv(PROCESSED / "nigeria_summary.csv", index=False)
     states.to_csv(PROCESSED / "state_dhs.csv", index=False)
     equity.to_csv(PROCESSED / "equity_dhs.csv", index=False)
+    national.to_csv(PROCESSED / "dhs_national.csv", index=False)
 
     for antigen in ["DTP3", "MCV1"]:
         current = summary[(summary["antigen"] == antigen) & (summary["year"] == 2025)].iloc[0]
