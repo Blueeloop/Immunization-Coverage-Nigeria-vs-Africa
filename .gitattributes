@@ -1,0 +1,3 @@
+*.ipynb linguist-language=Jupyter
+*.csv linguist-language=CSV
+docs/** linguist-generated=true
