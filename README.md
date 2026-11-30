@@ -2,7 +2,9 @@
 
 A portfolio analysis of Nigeria's routine immunization coverage against African peers, with a subnational and equity view from the 2023–24 Nigeria Demographic and Health Survey.
 
-[Open the dashboard](dashboard/index.html)
+[Open the live dashboard](https://blueeloop.github.io/Immunization-Coverage-Nigeria-vs-Africa/dashboard.html)
+
+GitHub `/blob/` links show source code only. Use the live Pages link above to view the rendered dashboard.
 
 ## Headline findings
 
