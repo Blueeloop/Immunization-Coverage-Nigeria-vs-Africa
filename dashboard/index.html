@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immunization Coverage: Nigeria vs Africa</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="mark">IC</span>
+      <div><strong>Immunization Coverage</strong><small>Nigeria · Africa peers · 2025 estimates</small></div>
+    </div>
+    <nav>
+      <a href="#benchmark">Benchmark</a>
+      <a href="#trends">Trends</a>
+      <a href="#states">States</a>
+      <a href="#equity">Equity</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <section class="hero">
+    <div>
+      <span class="kicker">Coverage ledger</span>
+      <h1>Immunization Coverage: Nigeria vs Africa</h1>
+      <p>Nigeria's national DTP3 and measles estimates remain well below the African country median. The survey view shows that the national average hides a large gap between states and between wealth groups.</p>
+    </div>
+    <div class="gap-board">
+      <div class="gap-row">
+        <div class="gap-top"><span>DTP3 gap to African median</span><strong>-22.5 pp</strong></div>
+        <div class="track"><div class="fill" style="width: 84%"></div></div>
+        <div class="gap-note">62.0% vs 84.5% African median</div>
+      </div>
+      <div class="gap-row">
+        <div class="gap-top"><span>MCV1 gap to African median</span><strong>-26.0 pp</strong></div>
+        <div class="track"><div class="fill" style="width: 92%"></div></div>
+        <div class="gap-note">56.0% vs 82.0% African median</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scorecard" id="benchmark">
+    <div class="score-row header"><span>Antigen</span><span>Nigeria 2025</span><span>African median</span><span>Gap</span><span>Since 2019</span></div>
+    <div class='score-row'><strong class='cap'>DTP3</strong><strong>62.0%</strong><strong>84.5%</strong><strong>-22.5</strong><strong>-4.0</strong></div><div class='score-row'><strong class='cap'>MCV1</strong><strong>56.0%</strong><strong>82.0%</strong><strong>-26.0</strong><strong>-2.0</strong></div>
+  </section>
+
+  <section class="section" id="trends">
+    <div class="section-head">
+      <div><h2>National trends</h2><p>Nigeria against the unweighted median of African countries with estimates in each year.</p></div>
+      <span class="pill">WUENIC</span>
+    </div>
+    <div class="duo">
+      <article class="card"><h3>DTP3</h3><p>Third dose of diphtheria-tetanus-pertussis vaccine.</p><div class="chart-frame"><img src="dtp3_trend.png" alt="DTP3 trend line"></div></article>
+      <article class="card"><h3>Measles, first dose</h3><p>MCV1 routine coverage among children in the target age range.</p><div class="chart-frame"><img src="mcv1_trend.png" alt="Measles first dose trend line"></div></article>
+    </div>
+    <article class="card" style="margin-top:16px">
+      <h3>Where improvement has stalled</h3>
+      <p>Change from 2019 to 2025. Nigeria is highlighted in blue among the weakest movers.</p>
+      <div class="chart-frame wide"><img src="stagnation.png" alt="Change in coverage since 2019"></div>
+    </article>
+  </section>
+
+  <section class="section" id="states">
+    <div class="section-head">
+      <div><h2>State-level survey view</h2><p>DHS 2023–24 estimates for children age 12–23 months.</p></div>
+      <span class="pill">DHS</span>
+    </div>
+    <div class="state-layout">
+      <div class="duo">
+        <article class="card"><h3>DTP3 by state</h3><p>from 10.9% in Sokoto to 94.6% in Cross River</p><div class="chart-frame"><img src="state_dtp3_map.png" alt="DTP3 coverage by state"></div></article>
+        <article class="card"><h3>Fully vaccinated by state</h3><p>lowest in Sokoto at 8.4%</p><div class="chart-frame"><img src="state_fully_map.png" alt="Fully vaccinated coverage by state"></div></article>
+      </div>
+      <aside class="side-stack">
+        <article class="card"><h3>Lowest DTP3 states</h3><ol class="rank-list"><li><span>Sokoto</span><strong>10.9%</strong></li><li><span>Zamfara</span><strong>12.6%</strong></li><li><span>Kebbi</span><strong>13.1%</strong></li><li><span>Kwara</span><strong>34.9%</strong></li><li><span>Niger</span><strong>36.7%</strong></li></ol></article>
+        <article class="card"><h3>Highest DTP3 states</h3><ol class="rank-list high"><li><span>Cross River</span><strong>94.6%</strong></li><li><span>Lagos</span><strong>87.6%</strong></li><li><span>Delta</span><strong>85.7%</strong></li><li><span>Federal Capital Territory</span><strong>84.8%</strong></li><li><span>Edo</span><strong>84.5%</strong></li></ol></article>
+        <div class="warn">WUENIC estimates 62.0% national DTP3 in 2025; DHS reports 53.4% for children age 12–23 months. Keep the two systems separate.</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="equity">
+    <div class="section-head">
+      <div><h2>Equity view</h2><p>The same DHS sample split by wealth quintile and place of residence.</p></div>
+      <span class="pill">DHS</span>
+    </div>
+    <div class="duo">
+      <article class="card"><h3>Wealth quintile</h3><p>DTP3 coverage rises from 35.7% in the lowest quintile to 85.3% in the highest.</p><div class="chart-frame"><img src="equity_wealth.png" alt="Coverage by wealth quintile"></div></article>
+      <article class="card"><h3>Urban and rural</h3><p>Urban children are 19.9 points above rural children on DTP3.</p><div class="chart-frame"><img src="equity_residence.png" alt="Coverage by residence"></div></article>
+    </div>
+    <div class="callout">
+      <article class="card"><span>Wealth gap, DTP3</span><strong>49.6</strong><small>percentage points between lowest and highest quintile</small></article>
+      <article class="card"><span>Residence gap, DTP3</span><strong>19.9</strong><small>percentage points between urban and rural children</small></article>
+      <article class="card"><span>National rank</span><strong>52</strong><small>of 54 African countries by 2025 DTP3 estimate</small></article>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="section-head">
+      <div><h2>Method and limits</h2><p>Two data systems, kept separate on purpose.</p></div>
+      <span class="pill">Care</span>
+    </div>
+    <div class="method-grid">
+      <article class="card"><h3>How to read this</h3><ul class="method-list">
+        <li>National trend charts use WHO/UNICEF WUENIC estimates only.</li>
+        <li>State and equity charts use the Nigeria DHS 2023–24 household survey only.</li>
+        <li>The African peer median is unweighted across African countries with a value in each year.</li>
+        <li>Stagnation is defined as no increase in coverage between 2019 and 2025.</li>
+        <li>DHS status can come from a card or maternal recall, so it is not a direct administrative count.</li>
+      </ul></article>
+      <article class="card"><h3>Comparability note</h3><div class="warn">WUENIC puts 2025 DTP3 at 62.0%, while the 2023–24 DHS reports 53.4% for children age 12–23 months. The 8.6 point difference reflects different methods, denominators and reference periods, not a data error.</div>
+      <p style="margin-top:12px">Small DHS state samples are shown in parentheses in the source report and should be read with care.</p></article>
+    </div>
+  </section>
+
+  <footer>
+    <span>Sources: WHO/UNICEF WUENIC via Our World in Data; Nigeria DHS 2023–24 Key Indicators; geoBoundaries Nigeria ADM1.</span>
+    <span>National estimates and household survey results are shown separately.</span>
+  </footer>
+</div>
+</body>
+</html>
