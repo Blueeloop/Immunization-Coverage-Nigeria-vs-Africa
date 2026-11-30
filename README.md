@@ -4,8 +4,6 @@ A portfolio analysis of Nigeria's routine immunization coverage against African 
 
 [Open the live dashboard](https://blueeloop.github.io/Immunization-Coverage-Nigeria-vs-Africa/dashboard.html)
 
-GitHub `/blob/` links show source code only. Use the live Pages link above to view the rendered dashboard.
-
 ## Headline findings
 
 - Nigeria's 2025 WUENIC DTP3 estimate is **62.0%**, compared with an African country median of **84.5%**.
