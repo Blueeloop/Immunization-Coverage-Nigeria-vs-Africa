@@ -1,0 +1,38 @@
+label,state,dtp3,measles,fully_basic,no_vaccinations,sample
+FCT-Abuja,Federal Capital Territory,84.8,79.9,45.6,5.8,83
+Benue,Benue,44.3,43.9,25.4,26.1,100
+Kogi,Kogi,37.1,27.5,16.8,54.2,77
+Kwara,Kwara,34.9,35.8,28.1,48.1,81
+Nasarawa,Nasarawa,67.1,56.1,42.3,17.5,114
+Niger,Niger,36.7,35.0,28.3,50.7,237
+Plateau,Plateau,47.1,43.9,25.3,26.7,126
+Adamawa,Adamawa,59.2,55.7,38.4,25.1,117
+Bauchi,Bauchi,58.2,57.0,51.4,32.3,318
+Borno,Borno,42.2,45.4,28.5,21.2,194
+Gombe,Gombe,59.8,58.5,49.2,25.5,95
+Taraba,Taraba,47.3,41.9,26.0,32.1,101
+Yobe,Yobe,51.3,59.0,37.4,17.5,181
+Jigawa,Jigawa,62.2,62.6,56.9,26.9,197
+Kaduna,Kaduna,48.0,45.3,35.7,34.0,368
+Kano,Kano,47.5,38.6,35.8,35.5,531
+Katsina,Katsina,53.3,53.7,45.3,34.1,290
+Kebbi,Kebbi,13.1,13.5,9.7,78.1,167
+Sokoto,Sokoto,10.9,10.9,8.4,84.2,196
+Zamfara,Zamfara,12.6,15.0,9.6,73.4,199
+Abia,Abia,79.7,75.4,38.0,1.3,43
+Anambra,Anambra,78.6,69.8,48.7,8.7,64
+Ebonyi,Ebonyi,75.9,70.4,57.9,1.8,132
+Enugu,Enugu,81.6,82.5,51.8,12.8,48
+Imo,Imo,83.4,83.3,59.1,5.0,84
+Akwa Ibom,Akwa Ibom,72.8,68.7,50.8,6.9,59
+Bayelsa,Bayelsa,73.4,70.8,63.4,14.9,34
+Cross River,Cross River,94.6,82.8,68.6,2.0,43
+Delta,Delta,85.7,86.7,68.1,6.2,115
+Edo,Edo,84.5,88.8,58.4,2.1,56
+Rivers,Rivers,71.0,68.4,55.7,21.2,118
+Ekiti,Ekiti,75.9,74.3,56.6,6.0,21
+Lagos,Lagos,87.6,88.0,66.1,3.1,177
+Ogun,Ogun,73.9,66.1,51.4,11.6,141
+Ondo,Ondo,63.9,65.1,50.9,23.5,44
+Osun,Osun,67.1,67.1,55.3,8.4,64
+Oyo,Oyo,52.6,55.2,31.1,26.9,105
