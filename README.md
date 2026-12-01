@@ -41,3 +41,15 @@ The dashboard can be opened locally from `dashboard/index.html`. GitHub Pages se
 - geoBoundaries Nigeria ADM1.
 
 WUENIC national estimates and DHS household survey results are kept in separate views because they use different methods, denominators and reference periods. See [data notes](notes/data_notes.md) for details.
+
+## Processed data dictionary
+
+All processed files are in `data/processed/`.
+
+- `trend_dtp3.csv` and `trend_mcv1.csv` (42 rows each): `year`, `nigeria`, `africa_median`, `gap_to_median` (percentage points versus the African median) and `africa_countries` (the number of countries with a value that year).
+- `nigeria_summary.csv` (84 rows): the trend fields plus `antigen` (`DTP3` or `MCV1`).
+- `peer_snapshot.csv` (108 rows): one row per country and antigen for 2025, with `Entity`, `Code`, `Year`, `antigen`, `coverage_2025`, `coverage_2019` and `change_since_2019`.
+- `state_dhs.csv` (37 rows) and `equity_dhs.csv` (7 rows): `label`, `state`, `dtp3`, `measles`, `fully_basic`, `no_vaccinations` (percentages) and `sample` (children aged 12-23 months). `equity_dhs.csv` adds `group_type` (`residence` or `wealth`).
+- `dhs_national.csv` (1 row): the national DHS benchmark using the same DHS columns.
+
+`notes/data_notes.md` explains why WUENIC and DHS estimates are kept separate.
